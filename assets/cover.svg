@@ -1,45 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="350" viewBox="0 0 1280 350" role="img" aria-label="Yokino337088 · 全栈游戏开发者">
-  <defs>
-    <linearGradient id="sky" x2="0" y2="1">
-      <stop stop-color="#9edbcc"/><stop offset=".72" stop-color="#fff5ca"/><stop offset="1" stop-color="#ecbf74"/>
-    </linearGradient>
-    <linearGradient id="mist"><stop stop-color="#fffbea"/><stop offset=".43" stop-color="#fffbea"/><stop offset=".71" stop-color="#fffbea" stop-opacity="0"/></linearGradient>
-    <radialGradient id="black" cx=".32" cy=".19" r=".8"><stop stop-color="#658780"/><stop offset=".5" stop-color="#244b48"/><stop offset="1" stop-color="#0c302f"/></radialGradient>
-    <radialGradient id="white" cx=".34" cy=".25" r=".8"><stop stop-color="#fff"/><stop offset=".7" stop-color="#fff9e4"/><stop offset="1" stop-color="#edcc91"/></radialGradient>
-    <clipPath id="frame"><rect x="3" y="3" width="1274" height="344" rx="36"/></clipPath>
-    <path id="star" d="M0 -12 Q1 -1 10 0 Q1 1 0 12 Q-1 1 -10 0 Q-1 -1 0 -12" fill="#edb246"/>
-    <path id="bird" d="M0 0 q11 -2 18 8 q5 -9 19 -12" fill="none" stroke="#316860" stroke-width="3" stroke-linecap="round"/>
-    <g id="stone">
-      <ellipse cy="6" rx="25" ry="23" fill="#805124" opacity=".42"/>
-      <circle r="24" stroke-width="1.5"/>
-      <ellipse cx="-8" cy="-12" rx="8" ry="4" transform="rotate(-22)" fill="#fff" opacity=".52" stroke="none"/>
-    </g>
-  </defs>
-  <g clip-path="url(#frame)">
-    <path fill="url(#sky)" d="M0 0h1280v350H0z"/>
-    <circle cx="933" cy="139" r="94" fill="#ffce66" stroke="#fff6d5" stroke-width="10"/>
-    <path fill="#fffbe5" d="M674 134q24-13 54-10q30-44 76-12q41-9 54 15h61v7zM1040 81h36q24-31 56-9q38-4 51 16h-143z"/>
-    <path fill="#8abdab" d="M480 260L713 83l108 106 43-38 65 53 175-91 67 51 109-83v269H480z"/>
-    <path fill="#598f7c" d="M480 265l281-88 50 30 43-14 104 47 185-74 38 14 99-69v239H480z"/>
-    <path fill="#275f59" d="M400 330q147-150 310-89t257 20q170-65 313-74v166H400z"/>
-    <path fill="url(#mist)" d="M0 0h1280v350H0z"/>
-    <use href="#bird" x="770" y="62"/><use href="#bird" transform="translate(821 84) scale(.65)"/>
-    <g transform="translate(796 244) matrix(1 -.14 .48 .64 0 0)">
-      <rect y="15" width="505" height="320" rx="16" fill="#8b542e"/>
-      <rect width="505" height="320" rx="16" fill="#ffdc96" stroke="#b67c3f" stroke-width="5"/>
-      <path d="M30 30h444M30 104h444M30 178h444M30 252h444M30 30v222M104 30v222M178 30v222M252 30v222M326 30v222M400 30v222M474 30v222" fill="none" stroke="#9e6f38" stroke-width="2.5"/>
-    </g>
-    <g stroke="#153f39" fill="url(#black)"><use href="#stone" x="914" y="239"/><use href="#stone" x="1024" y="277"/><use href="#stone" x="1136" y="208"/><use href="#stone" x="1245" y="245"/></g>
-    <g stroke="#c3945c" fill="url(#white)"><use href="#stone" x="988" y="228"/><use href="#stone" x="950" y="287"/><use href="#stone" x="1098" y="266"/><use href="#stone" x="1060" y="324"/></g>
-    <g transform="translate(73 74)">
-      <use href="#star" x="10"/><path d="M32 0h76" stroke="#c79348" stroke-width="2"/>
-      <text x="124" y="7" font-family="Verdana, sans-serif" font-size="18" letter-spacing="4" font-weight="bold" fill="#227263">GAME DEVELOPER</text>
-      <text y="105" x="-4" font-family="DejaVu Sans, Arial, sans-serif" font-size="83" letter-spacing="-3" font-weight="bold" fill="#123f3d">Yokino337088</text>
-      <text y="172" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="36" font-weight="bold" fill="#176d5f">全栈游戏开发者</text>
-      <text y="218" font-family="Verdana, sans-serif" font-size="24" letter-spacing="2" fill="#466960">RevGame × Revolution</text>
-      <use href="#star" x="640" y="67"/><use href="#star" transform="translate(662 42) scale(.54)"/>
-    </g>
-  </g>
-  <rect x="3" y="3" width="1274" height="344" rx="36" stroke="#276b60" stroke-width="6" fill="none"/>
-  <rect x="12" y="12" width="1256" height="326" rx="28" stroke="#c79551" stroke-width="2" fill="none"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="350" viewBox="0 0 1280 350">
+<title>想陶朴智妍的吉吉 · 实践改造人的认识</title>
+<defs><linearGradient id="b"><stop stop-color="#111918"/><stop offset="1" stop-color="#1e3d36"/></linearGradient></defs>
+<rect width="1280" height="350" rx="22" fill="url(#b)"/>
+<rect x="16" y="16" width="1248" height="318" rx="12" stroke="#a78e60" stroke-opacity=".55" fill="none"/>
+<g fill="none" stroke="#c7aa77">
+<path d="M891 274V148c0-48 34-79 111-106 77 27 111 58 111 106v126z"/>
+<path d="M917 254V152c0-37 27-63 85-87 58 24 85 50 85 87v102z" opacity=".6"/>
+<path d="M943 235v-76c0-26 20-47 59-65 39 18 59 39 59 65v76z" opacity=".36"/>
+<path d="M80 85h66"/>
+</g>
+<path d="M1002 147q1 20 22 23-21 3-22 23-2-20-23-23 21-3 23-23" fill="#ead8a6"/>
+<g font-family="Microsoft YaHei, sans-serif">
+<text x="80" y="161" font-size="65" font-weight="700" fill="#faf4e5">想陶朴智妍的吉吉</text>
+<text x="83" y="217" font-size="31" letter-spacing="3" fill="#e8d4a8">实践改造人的认识</text>
+<text x="83" y="271" font-size="22" fill="#b7d0c4">全栈游戏开发者　·　RevGame × Revolution</text>
+</g></svg>

@@ -1,6 +1,6 @@
-![Yokino337088 · 全栈游戏开发者 · RevGame 与 Revolution](assets/cover.png)
+![想陶朴智妍的吉吉 · 全栈游戏开发者 · RevGame 与 Revolution](assets/cover.png)
 
-你好，我是 **想陶朴智妍的吉吉**。我想成为**最年轻的游戏开发技术专家**，有一天，能以技术总监的身份带着团队做出我们自己也舍不得放下的游戏。
+专注于游戏开发，我要成为最年轻的游戏开发技术专家，我要当技术总监
 
 我是一名全栈游戏开发者。做一款围棋游戏时，我喜欢顺着玩家点下的那一手棋，一直追到它在另一台手机上落下为止。
 
@@ -39,6 +39,6 @@
 
 ## 🎧 我喜欢的偶像
 
-| T-ara · 朴智妍 | Apink · 孙娜恩 | EXID · 许率智 |
-| :---: | :---: | :---: |
-| <img src="assets/jiyeon.jpg" alt="T-ara 朴智妍" width="245"> | <img src="assets/naeun.jpg" alt="Apink 孙娜恩" width="243"> | <img src="assets/solji.jpg" alt="EXID 许率智" width="204"> |
+| T-ara · 朴智妍 | Apink · 孙娜恩 |
+| :---: | :---: |
+| <img src="assets/jiyeon.jpg" alt="T-ara 朴智妍" width="270"> | <img src="assets/naeun.jpg" alt="Apink 孙娜恩" width="283"> |
